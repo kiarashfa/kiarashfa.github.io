@@ -25,7 +25,7 @@ jobs:
       # Runs `npm run build`: the type and content check, then the static build.
       - uses: withastro/action@v6
         with:
-          node-version: 24
+          node-version: 26
 
   deploy:
     name: Deploy
