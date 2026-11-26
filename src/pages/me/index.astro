@@ -52,5 +52,27 @@ const groups = [
         </ul>
       </section>
     ))}
+
+    <section class="sec privacy" id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy</h2>
+      <p>
+        {SITE.name} has no server and no accounts. The only thing it keeps is the quality you choose
+        for the mercury stage, and that stays in this browser.
+      </p>
+      <!-- prettier-ignore -->
+      <p>
+        <strong>Analytics.</strong> If you accept analytics in the cookie bar, Google Analytics
+        counts visits to this site: the page, which part of the world you visit from and your
+        browser type. It never receives anything you type or upload here, and if you decline it is
+        not loaded at all. One answer covers every project on kiarashfa.github.io. You can change it
+        at any time:
+        <button type="button" class="consent-open" data-consent-open>Cookie settings</button>.
+      </p>
+      <p>
+        Questions about privacy? Open an issue on{' '}
+        <a href="https://github.com/kiarashfa/kiarashfa.github.io/issues">GitHub</a> or write to{' '}
+        <a href="mailto:kiarashfa@gmail.com">kiarashfa@gmail.com</a>.
+      </p>
+    </section>
   </article>
 </BaseLayout>

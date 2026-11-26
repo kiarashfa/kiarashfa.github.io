@@ -39,8 +39,26 @@
     text-decoration: none;
     transition: color 0.2s;
   }
-  .site-header-nav a:hover {
+  .site-header-nav a:hover,
+  .site-header-nav .consent-open:hover {
     color: var(--color-ink);
+  }
+  /* "Cookie settings" reopens the cookie bar. It lives in the footer; the header carries it only
+     on the stage's home, where the footer is hidden. */
+  .consent-open {
+    all: unset;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .consent-open:focus-visible {
+    outline: 1px solid var(--color-brass);
+    outline-offset: 3px;
+  }
+  .site-header-consent {
+    display: none;
+  }
+  html.gl[data-view='home'] .site-header-consent {
+    display: inline;
   }
   .quality {
     display: none;
@@ -90,7 +108,8 @@
     text-decoration: none;
     transition: color 0.2s;
   }
-  .site-footer a:hover {
+  .site-footer a:hover,
+  .site-footer .consent-open:hover {
     color: var(--color-ink);
   }
   @media (max-width: 640px) {
@@ -851,6 +870,19 @@
     text-decoration: underline;
     text-decoration-color: rgb(214 179 111 / 0.5);
     text-underline-offset: 4px;
+  }
+  .privacy strong {
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .privacy .consent-open {
+    text-decoration: underline;
+    text-decoration-color: var(--color-hair);
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.2s;
+  }
+  .privacy .consent-open:hover {
+    text-decoration-color: var(--color-brass);
   }
   .links {
     display: grid;

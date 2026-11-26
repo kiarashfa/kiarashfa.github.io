@@ -2,6 +2,7 @@
 import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
 import { SITE } from '../config/site';
+import ConsentBar from '../components/ConsentBar.astro';
 import Head, { type Props as HeadProps } from '../components/Head.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import SiteHeader from '../components/SiteHeader.astro';
@@ -44,5 +45,9 @@ const { view = 'page', slug, footer = true, ...head } = Astro.props;
       <slot />
     </main>
     {footer && <SiteFooter />}
+    <!-- Kept across page changes, so the bar wired on the first page keeps working. -->
+    <div transition:persist="consent">
+      <ConsentBar />
+    </div>
   </body>
 </html>

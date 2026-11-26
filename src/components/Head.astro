@@ -1,7 +1,6 @@
 ---
 import { Font } from 'astro:assets';
 import { SITE } from '../config/site';
-import Analytics from './Analytics.astro';
 
 export interface Props {
   /** The page's own title; the site name is added after it. Omit on the home. */
@@ -59,5 +58,3 @@ const imageURL = new URL(image, Astro.site);
 <Font cssVariable="--font-bodoni" preload={[{ subset: 'latin', style: 'normal' }]} />
 <Font cssVariable="--font-cormorant" preload={[{ subset: 'latin', weight: '300' }]} />
 <Font cssVariable="--font-manrope" preload={[{ subset: 'latin' }]} />
-
-<Analytics />
