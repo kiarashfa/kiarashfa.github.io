@@ -23,6 +23,7 @@ const { view = 'page', slug, footer = true, ...head } = Astro.props;
 <!doctype html>
 <html lang={SITE.locale} data-view={view} data-slug={slug} transition:animate="none">
   <head>
+    <meta charset="utf-8" />
     <script is:inline>
       // before the first paint: mark that scripts run, and that the stage is about to start
       (function (d) {
