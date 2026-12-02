@@ -2,12 +2,30 @@
   "name": "KiarashFa",
   "short_name": "KiarashFa",
   "description": "Everything I make, in one place.",
-  "start_url": "/",
-  "display": "browser",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
   "background_color": "#060607",
   "theme_color": "#060607",
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
