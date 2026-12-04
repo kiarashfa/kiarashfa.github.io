@@ -11,3 +11,5 @@ npm-debug.log*
 .idea/
 .vscode/
 Thumbs.db
+tests/e2e/.results/
+tests/e2e/.report/

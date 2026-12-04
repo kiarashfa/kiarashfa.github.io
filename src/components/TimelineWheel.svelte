@@ -91,9 +91,9 @@
     if (!ready) return '';
     const o = offset(i),
       a = Math.abs(o);
-    if (a > visible + 3.2) return 'visibility:hidden';
-    const opacity =
-      a <= visible ? 1 - a * 0.2 : Math.max(0, 0.2 - Math.max(0, a - visible - 1) * 0.08);
+    if (a > visible + 1.2) return 'visibility:hidden';
+    // Rows stay readable (text contrast 4.5:1); the mask on the list fades its two ends.
+    const opacity = 1 - a * 0.03;
     return `transform:translateY(${(o * rowHeight).toFixed(1)}px);opacity:${opacity};z-index:${100 - Math.round(a * 10)}`;
   }
 
