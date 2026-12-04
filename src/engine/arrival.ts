@@ -94,7 +94,8 @@ export async function startArrival(
     const cta = el('converge-cta') as HTMLAnchorElement | null;
     if (cta) {
       cta.href = p.href;
-      cta.setAttribute('aria-label', `Open ${p.name}`);
+      // The accessible name must contain the visible words "Open the project" (WCAG 2.5.3).
+      cta.setAttribute('aria-label', `Open the project: ${p.name}`);
     }
     document.querySelectorAll<HTMLAnchorElement>('#home-index a[data-slug]').forEach((a) => {
       if (a.dataset.slug === p.slug) a.setAttribute('aria-current', 'true');
